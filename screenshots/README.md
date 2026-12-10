@@ -12,3 +12,5 @@
 10. [10_clipboard.png](./10_clipboard.png) — Clipboard History & Snippets
 11. [11_launcher.png](./11_launcher.png) — Quick Launcher & Project Inspector
 12. [12_settings.png](./12_settings.png) — Settings, UI Themes, Custom Theme Builder & Gemini AI
+
+13. [13_overview.png](./13_overview.png) - Overview Dashboard (v1.4)

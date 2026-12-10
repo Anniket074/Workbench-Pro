@@ -1,6 +1,6 @@
 # Workbench Pro
 
-![Workbench Pro overview dashboard](screenshots/02_overview.png)
+![Workbench Pro overview dashboard](screenshots/13_overview.png)
 
 A desktop workspace that keeps tasks, plans, notes and study material in one window, built with Electron, React and TypeScript.
 
